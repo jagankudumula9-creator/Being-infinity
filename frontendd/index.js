@@ -1,1 +1,1 @@
-console.alert("hello");
+alert("hello");
